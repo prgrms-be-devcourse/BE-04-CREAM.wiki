@@ -4,13 +4,13 @@
 # 1. 이름
 #### 1-1. 패키지 이름은 소문자로 구성
 패키지 이름은 소문자를 사용하여 작성한다. 단어별 구문을 위해 언더스코어(_)나 대문자를 섞지 않는다.
+- 나쁜 예
 ```java
-//나쁜 예
 package com.navercorp.apiGateway
 package com.navercorp.api_gateway
 ```
+- 좋은 예
 ```java
-//좋은 예
 package com.navercorp.apigateway
 ```
 #### 1-2. @Entity 작성
