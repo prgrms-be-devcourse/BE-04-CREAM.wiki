@@ -13,7 +13,7 @@ package com.navercorp.api_gateway
 //좋은 예
 package com.navercorp.apigateway
 ```
-#### 1-2. @Entity    
+#### 1-2. @Entity 작성 시 규칙
 - `@Table` 의 name 속성은 대문자와 언더스코어(_)를 사용하여 복수형으로 작성합니다.
 - `@Column` 의 name 속성은 대문자와 언더스코어(_)를 사용하여 작성합니다.
 - `@Id` 가 붙은 `@Column` 의 name 속성은 "ID"로 작성합니다.
