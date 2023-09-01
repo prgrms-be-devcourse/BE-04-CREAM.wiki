@@ -15,6 +15,8 @@
 <li>개발 업무를 도와주는 많은 플러그인을 가지고 있음</li>
 </ol>
 
+---
+
 <h1>Github Actions</h1>
 <ul>
 <li>Github 저장소를 기반으로 소프트웨어 개발 Workflow를 자동화 할 수 있는 도구입니다.</li>
@@ -30,6 +32,9 @@
 <li>Github와 통합</li>
 <li>모든 언어 어플리케이션 빌드, 테스트 및 배포</li>
 </ol>
+
+---
+
 <h1>Jenkins vs Github Actions</h1>
 
 
@@ -42,6 +47,7 @@ Jenkins | Github Actions
 캐싱 기법을 위해 플러그인을 제공하고 있다. | 캐싱이 필요하다면 직접 캐싱 매커니즘을 작성해야 한다.
 공유할 수 있는 기능을 제공하지 않는다. | Github 마켓 플레이스를 통해 공유가 가능하다.
 
+---
 
 <h1>결정</h1>
 <p>Github Actions는 다음의 장점이 존재한다.</p>
