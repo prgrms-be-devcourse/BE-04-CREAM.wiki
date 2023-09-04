@@ -42,9 +42,9 @@ issue 를 Closed 할 경우 해당 issue의 status 가 Done 으로 변경됩니�
 
 pull request 가 merge 될 경우 해당 issue의 status 가 Done 으로 변경됩니다.
 
-### ****Code review requested****
+### ****Code changes requested****
 
-pull request 에 review 가 설정되어 있다면 해당 issue의 status 가 In review 로 변경됩니다.
+pull request 에 reviewer 가 Request changes 를 선택하면 해당 issue의 status 가 In review 로 변경됩니다.
 
 ---
 **REF**
