@@ -53,6 +53,9 @@ public class ModuleApiApplicationTest {
     }
 ```
 
+4. 생성된 액세스 토큰을 AUTHORIZATION 헤더에 넣는다.
+![image](https://github.com/prgrms-be-devcourse/BE-04-CREAM/assets/70372188/688e0bc0-67fb-4f11-83bf-15960f475a8e)
+
 - 사용 예시(링크로 대체 예정)
 ```java
 @Transactional
