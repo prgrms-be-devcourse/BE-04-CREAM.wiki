@@ -34,9 +34,11 @@ public class ModuleApiApplicationTest {
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 1. 스프링 시큐리티 설정파일(SecurityConfiguration.class)을 편리하게 사용하기 위해 @WebMvcTest 대신 @SpringBootTest를 사용하여 컨트롤러 테스트 진행
+
 ![image](https://github.com/prgrms-be-devcourse/BE-04-CREAM/assets/70372188/04785f00-b36b-42ee-b3d3-028ee8844702)
 
 2. .apply(SecurityMockMvcConfigurers.springSecurity()) 추가
+
 ![image](https://github.com/prgrms-be-devcourse/BE-04-CREAM/assets/70372188/ac511991-4c17-4400-a39c-d18029178c4e)
 
 3. JwtTokenUtils, JwtConfigure 클래스를 통해 직접 액세스 토큰 생성
