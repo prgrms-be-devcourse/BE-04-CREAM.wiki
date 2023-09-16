@@ -58,3 +58,18 @@ public class ModuleApiApplicationTest {
 
 [사용 예시 바로가기](https://github.com/prgrms-be-devcourse/BE-04-CREAM/blob/97e8dcb967fc91e134a674e3d4814422bc1c7060/module-api/src/test/java/com/programmers/dev/inventory/ui/InventoryControllerTest.java)
 </details>
+
+
+#### *멀티모듈 사용 시 런타임 시점에서 Lombok 이 적용되지 않아요..!*
+
+<details>
+<summary>[해결 방법]</summary>
+
+<!-- summary 아래 한칸 공백 두어야함 -->
+```java
+annotationProcessor 'org.projectlombok:lombok'
+```
+Lombok dependencies 를 가진 모듈을 의존하고 있는 모듈일지라도, 해당 모듈에 annotationProcessor 가 적용되지 않았다면 런타임 시점에서 Lombok 관련 어노테이션이 적용되지 않는다.
+
+Lombok 을 사용하는 모든 모듈에서 Lombok annotationProcessor 가 정상적으로 적용됐는지 확인하자.
+</details>
