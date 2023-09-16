@@ -27,7 +27,7 @@ public class ModuleApiApplicationTest {
 ```
 </details>
 
-#### *JWT 토큰을 사용한 권한 인증 테스트에서 인증이 되지 않아요...*
+#### *JWT 토큰을 사용한 권한 인증 테스트에서 인증이 되지 않아요..!*
 
 <details>
 <summary>[해결 방법]</summary>
