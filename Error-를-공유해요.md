@@ -1,6 +1,6 @@
 # Error 공유 페이지 입니다. 
 
-#### *module-domain에 @SpringBootTest 테스트 코드 작성시 autowired 문제가 발생해요..!*
+### *module-domain에 @SpringBootTest 테스트 코드 작성시 autowired 문제가 발생해요..!*
 
 <details>
 <summary>[해결 방법]</summary>
@@ -27,7 +27,7 @@ public class ModuleApiApplicationTest {
 ```
 </details>
 
-#### *JWT 토큰을 사용한 권한 인증 테스트에서 인증이 되지 않아요..!*
+### *JWT 토큰을 사용한 권한 인증 테스트에서 인증이 되지 않아요..!*
 
 <details>
 <summary>[해결 방법]</summary>
@@ -60,7 +60,7 @@ public class ModuleApiApplicationTest {
 </details>
 
 
-#### *멀티모듈 사용 시 런타임 시점에서 Lombok 이 적용되지 않아요..!*
+### *멀티모듈 사용 시 런타임 시점에서 Lombok 이 적용되지 않아요..!*
 
 <details>
 <summary>[해결 방법]</summary>
