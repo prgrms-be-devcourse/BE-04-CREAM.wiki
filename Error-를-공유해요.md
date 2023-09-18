@@ -73,3 +73,20 @@ Lombok dependencies 를 가진 모듈을 의존하고 있는 모듈일지라도,
 
 Lombok 을 사용하는 모든 모듈에서 Lombok annotationProcessor 가 정상적으로 적용됐는지 확인하자.
 </details>
+
+
+### *멀티모듈 사용 시 @Component를 명시해주어도 Spring Bean으로 등록되지 않아요..!*
+
+<details>
+<summary>[해결 방법]</summary>
+
+<!-- summary 아래 한칸 공백 두어야함 -->
+`@ComponentScan`이 Spring Bean으로 등록하는 방법
+- `value` 혹은 `basePackages`의 값으로 component scan의 시작지점을 명시할 수 있다.
+- 위의 값들을 명시하지 않으면 `@ComponentScan`이 작성된 패키지 아래의 모든 `@Component`, `@Bean`을 찾아서 Spring Bean으로 등록한다.
+
+**이는 다른 모듈이라도 패키지 구조가 동일하다면 다른 모듈에도 적용됨.**
+예시) `module-api`의 `@ComponentScan`의 위치 : src/main/java/com/programmers 일 경우, `module-domain`의 src/main/java/com/programmers 하위에 있는 Spring Bean도 등록한다.
+
+따라서 처음 프로젝트 생성하였을 경우 `src/main/java/com/programmers/dev`에 생성된 `ModuleApiApplication`클래스를 `src/main/java/com/programmers`로 옮겨주었더니 모든 Spring Bean들을 등록해주는것을 확인할 수 있다. 
+</details>
