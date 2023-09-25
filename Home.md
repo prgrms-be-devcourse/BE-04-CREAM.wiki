@@ -17,7 +17,7 @@
 ## Github Projects
 - [Github Projects 설명 바로가기](https://github.com/prgrms-be-devcourse/BE-04-CREAM/wiki/Github-Projects)
 
-## 시퀸스 다이어그램
+## API 시퀸스 다이어그램
 - [입찰](https://github.com/prgrms-be-devcourse/BE-04-CREAM/wiki/%EC%9E%85%EC%B0%B0)
 
 - [보관판매](https://github.com/prgrms-be-devcourse/BE-04-CREAM/wiki/%EB%B3%B4%EA%B4%80%ED%8C%90%EB%A7%A4)
